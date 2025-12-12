@@ -18,7 +18,7 @@ app.use((req, res, next) => {
   next();
 });
 
-const MONGO_URI = "mongodb+srv://parthdevani2121_db_user:yoVqrYPIg1VpIaNt@cluster0.tkqsfpf.mongodb.net/?appName=Cluster0";
+const MONGO_URI = "mongodb+srv://0";
 
 mongoose.connect(MONGO_URI)
   .then(() => console.log('✅ Connected to MongoDB successfully'))
